@@ -1,6 +1,7 @@
 import React from 'react';
 import creatures from './creatures';
 import { ELEMENTS } from './constants';
+import { newsletterUrl, feedbackUrl } from './octonionLinks';
 import './TitleScreen.css';
 
 const FIRST_YEAR = 2024;
@@ -124,6 +125,11 @@ function TitleScreen({ onSelectMode, tutorialDone = true }) {
       </main>
 
       <footer className="title-footer">
+        <p className="title-footer-links">
+          <a href={newsletterUrl('title')} target="_blank" rel="noopener noreferrer">Get news of new games</a>
+          <span aria-hidden="true"> · </span>
+          <a href={feedbackUrl('title')} target="_blank" rel="noopener noreferrer">Send feedback</a>
+        </p>
         © {years} Edward Thomson (
         {WEBSITE_URL ? (
           <a href={WEBSITE_URL} target="_blank" rel="noopener noreferrer">Octonion Games</a>

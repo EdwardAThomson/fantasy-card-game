@@ -1,5 +1,6 @@
 import React from 'react';
 import { ELEMENTS } from './constants';
+import { newsletterUrl, feedbackUrl } from './octonionLinks';
 import { CrossedSwordsIcon, TrophyIcon, BrokenShieldIcon } from './GameIcons';
 
 // Snapshot the bits of a creature the result screen shows, so later state
@@ -94,6 +95,14 @@ function BattleResult({ result, singlePlayer, onContinue, onNewGame, onHome }) {
           <button type="button" className="btn btn-primary modal-continue" onClick={onContinue}>Continue</button>
         )}
       </div>
+
+      {isGame && (
+        <p className="result-links">
+          <a href={feedbackUrl('result')} target="_blank" rel="noopener noreferrer">How was it? Send feedback</a>
+          <span aria-hidden="true"> · </span>
+          <a href={newsletterUrl('result')} target="_blank" rel="noopener noreferrer">Get news of new games</a>
+        </p>
+      )}
     </div>
   );
 }
