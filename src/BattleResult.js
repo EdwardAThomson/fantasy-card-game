@@ -100,7 +100,7 @@ function BattleResult({ result, singlePlayer, onContinue, onNewGame, onHome }) {
         <p className="result-links">
           <a href={feedbackUrl('result')} target="_blank" rel="noopener noreferrer">How was it? Send feedback</a>
           <span aria-hidden="true"> · </span>
-          <a href={newsletterUrl('result')} target="_blank" rel="noopener noreferrer">Get news of new games</a>
+          <a href={newsletterUrl('result')} target="_blank" rel="noopener noreferrer">Sign up for news</a>
         </p>
       )}
     </div>

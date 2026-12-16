@@ -126,7 +126,7 @@ function TitleScreen({ onSelectMode, tutorialDone = true }) {
 
       <footer className="title-footer">
         <p className="title-footer-links">
-          <a href={newsletterUrl('title')} target="_blank" rel="noopener noreferrer">Get news of new games</a>
+          <a href={newsletterUrl('title')} target="_blank" rel="noopener noreferrer">Sign up for news</a>
           <span aria-hidden="true"> · </span>
           <a href={feedbackUrl('title')} target="_blank" rel="noopener noreferrer">Send feedback</a>
         </p>
